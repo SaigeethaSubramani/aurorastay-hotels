@@ -14,7 +14,7 @@ BACKEND_URL = "http://localhost:7860"
 # ---------------------------------------------------------
 
 st.set_page_config(
-    page_title="NovaCrest",
+    page_title="AuroraStay Hotels",
     page_icon="🏨",
     layout="wide"
 )
@@ -59,8 +59,8 @@ with st.sidebar:
 # Main area
 # ---------------------------------------------------------
 
-st.title("🏨 NovaCrest")
-st.write("Ask a question about Salesforce manuals.")
+st.title("🏨AuroraStay Hotels")
+st.write("Ask a question about Aurorastay Hotels.")
 
 
 # ---------------------------------------------------------
@@ -80,7 +80,7 @@ response_type = st.radio(
 
 query = st.text_input(
     "Your question",
-    placeholder="e.g., Can I use Salesforce on mobile devices, and are there any editions where mobile is not available?"
+    placeholder="e.g., What is your refund policy?"
 )
 
 
