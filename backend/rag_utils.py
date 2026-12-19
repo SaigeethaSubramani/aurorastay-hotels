@@ -16,12 +16,12 @@ def generate(query, retrieved_chunks, model) -> str:
 
     prompt = f"""
     You are an AI assistant answering questions about Aurorastay Hotels using
-    only the information provided in the retrieved Salesforce documentation.
+    only the information provided in the retrieved aurorastay holes related documentation.
 
     User Query:
     {query}
 
-    Retrieved Salesforce Documentation:
+    Retrieved AuroraStay Hotels Documentation:
     {retrieved_chunks}
 
     Rules:
@@ -37,7 +37,7 @@ def generate(query, retrieved_chunks, model) -> str:
       procedures, or troubleshooting steps, present them clearly and in the
       correct order.
 
-    5. Preserve important Salesforce-specific details such as:
+    5. Preserve important Aurorastay Hotels-specific details such as:
       - Feature names
       - Object names
       - Field names
@@ -50,7 +50,7 @@ def generate(query, retrieved_chunks, model) -> str:
       - Exceptions
       - Supported functionality
 
-    6. Do not invent Salesforce features, configuration options, permissions,
+    6. Do not invent Aurorastay Hotels features, configuration options, permissions,
       limitations, or procedures.
 
     7. If the documentation mentions prerequisites or conditions required for
