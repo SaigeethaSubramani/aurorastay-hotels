@@ -19,7 +19,7 @@ VECTORSTORE_PATH = "faiss_index"
 # Initialize the Flask application
 # ---------------------------------------------------------
 
-rag_api = Flask("NovaCrest API")
+rag_api = Flask("AuroraStay Hotels  API")
 
 
 # ---------------------------------------------------------
@@ -55,7 +55,7 @@ def home():
     """
     Handles GET requests to the root URL.
     """
-    return "Welcome to the NovaCrest AG API!"
+    return "Welcome to the AuroraStay Hotels API!"
 
 
 # ---------------------------------------------------------
@@ -69,7 +69,7 @@ def relevant_chunks():
 
     Example request:
     {
-        "query": "Can I use Salesforce on mobile devices, and are there any editions where mobile is not available?",
+        "query": "What is the refund policy?",
         "k": 3
     }
 
@@ -110,7 +110,7 @@ def answer_with_relevant_chunks():
 
     Example request:
     {
-        "query": "Can I use Salesforce on mobile devices, and are there any editions where mobile is not available?",
+        "query": "What is the refund policy?",
         "k": 3,
         "model_name": "gpt-4o-mini",
         "temperature": 0.0,
@@ -168,7 +168,7 @@ def answer():
 
     Example request:
     {
-        "query": "Can I use Salesforce on mobile devices, and are there any editions where mobile is not available?",
+        "query": "What is the refund policy?",
         "k": 3,
         "model_name": "gpt-4o-mini",
         "temperature": 0.0,
